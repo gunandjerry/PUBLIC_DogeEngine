@@ -1,0 +1,1082 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Common">
+      <UniqueIdentifier>{902b859c-33c0-4330-b203-b5fa3f57a83e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Structures">
+      <UniqueIdentifier>{529f6902-f104-4352-b27e-2599446c7429}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures">
+      <UniqueIdentifier>{13bafb4e-39c7-412c-89ed-cbab50d6ccdb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures\Standard">
+      <UniqueIdentifier>{7b97092e-0cc7-44b4-92bd-97224f051774}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures\Standard\Interface">
+      <UniqueIdentifier>{d840bcd5-4543-4f76-9c3b-5a0a1bb6256f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures\Billboard">
+      <UniqueIdentifier>{c35beca7-a30f-42f0-ac43-39aba1db23c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures\Gizmo">
+      <UniqueIdentifier>{79716db0-0cbc-483a-8056-e9b63ce918dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures\Shader">
+      <UniqueIdentifier>{94f97ba8-74e1-4803-aee5-79c53d5acf81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures\Skybox">
+      <UniqueIdentifier>{4e6abdb9-aa4e-4dbb-9c95-7a54f35de72f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Engine Structures">
+      <UniqueIdentifier>{f65b58e0-3a19-4c12-b10e-14483ed480dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Physics Structures">
+      <UniqueIdentifier>{a2abc336-f942-4608-8568-85d38ca12701}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Physics Structures\PhysicsMaterial">
+      <UniqueIdentifier>{81518cb6-b182-4baf-befd-aedd39964739}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{ff9ce7c1-2753-4028-85e3-73d77ebfb72e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Physics Manager">
+      <UniqueIdentifier>{3f17462d-51bd-4e1b-b136-82350c3f1c79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Physics Manager\in course of renovating">
+      <UniqueIdentifier>{3f9a452a-2e40-45b7-873f-8aa294a60b9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Physics Manager\PhysicsActor">
+      <UniqueIdentifier>{45d50635-f1f3-40a2-a3b1-d1ce95953df0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Physics Manager\PhysicsScene">
+      <UniqueIdentifier>{54894b4e-0eca-44f6-b7ec-1e4d5142b8a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Resource Manager">
+      <UniqueIdentifier>{640c103c-1a93-4500-a788-4e3a0bd9600f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Resource Manager\Bank">
+      <UniqueIdentifier>{fbd513a4-cf8d-4e0c-b985-272eaa01da32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Scene Manager">
+      <UniqueIdentifier>{6a1827ee-3be2-43fb-aac8-7c413d08ac00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Sound Manager">
+      <UniqueIdentifier>{2e4ca05a-3fb1-49f0-995a-eceb6f6cdeb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Time Manager">
+      <UniqueIdentifier>{0bd7856c-178c-4024-829e-32cec4a28aa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Network Manager">
+      <UniqueIdentifier>{8f3b6ed9-bc0a-46b9-a08f-5fad44a410f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Input Manager">
+      <UniqueIdentifier>{0d796d13-5e78-4855-97f5-70965145d872}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Debug Manager">
+      <UniqueIdentifier>{aca06b89-4401-4424-8cf0-276c946f4fc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Debug Manager\LogUnit">
+      <UniqueIdentifier>{c7c62fc2-255b-467a-95d5-8b71a00b869d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Debug Manager\Writer">
+      <UniqueIdentifier>{8455cf7a-8db2-4469-a8bf-d588f6e4e0a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Rendering Manager">
+      <UniqueIdentifier>{925d6b48-f347-4d2f-8403-f8cb12b03fa9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Rendering Manager\Shader Resource Manager">
+      <UniqueIdentifier>{bb3166ac-0a8a-4fee-aa78-bd02f1f9a8a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Rendering Manager\Shader Resource Manager\Shader Constant Data">
+      <UniqueIdentifier>{ca7d2d89-e6c1-4569-9424-fba5e8b39d01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Rendering Manager\Shader Resource Manager\Shader Constant Data\Container">
+      <UniqueIdentifier>{161f5c8f-9f50-40bc-aba1-5f21de9fc964}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Rendering Manager\Shader Resource Manager\Shader Texture">
+      <UniqueIdentifier>{c1d56669-682b-4f01-a273-57dda7817608}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Rendering Manager\Rendering State Manager">
+      <UniqueIdentifier>{8d428e7f-45f1-45da-8c9b-757c6a73ecc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Window Manager">
+      <UniqueIdentifier>{c06432ab-62d2-4df8-be34-d08b52d769f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Window Manager\Window">
+      <UniqueIdentifier>{75247e38-5f94-4452-b0dd-9ca0e08c5b4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Window Manager\Window Resource">
+      <UniqueIdentifier>{ab4072c4-207f-4d43-b060-526ca6fc535f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Framework">
+      <UniqueIdentifier>{8fae1bdf-b48f-4b0c-aa9c-85b56833f456}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object">
+      <UniqueIdentifier>{3a873023-98f2-45c8-bddb-7ddd7c0c5476}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component">
+      <UniqueIdentifier>{0b272f31-f82b-4543-b8b4-042e4a9469c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Audio Manager">
+      <UniqueIdentifier>{a8048279-262e-4bb8-91c2-6f4e03ee8b36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Animator 3D">
+      <UniqueIdentifier>{551c1dc7-71ea-4b25-9960-428994cf7bcb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Camera">
+      <UniqueIdentifier>{66fc62d9-f7e0-4c06-9888-6b81fd8f74cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Event Manager">
+      <UniqueIdentifier>{70ab4c62-d0d1-493e-a4e8-8bc1ea6c1998}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider 2D">
+      <UniqueIdentifier>{8fd6a1d5-b419-4e53-a8b7-2800a439c47c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider 2D\Circle Collider 2D">
+      <UniqueIdentifier>{81010781-d4f1-449c-ae14-2b7e3df52a06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider 2D\Box Collider 2D">
+      <UniqueIdentifier>{41af9279-f819-47b3-90cb-386ac26d14dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Finite State Machine">
+      <UniqueIdentifier>{6fa21e6f-138d-4bb7-8f0b-a2c4149d6f16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Finite State Machine\State">
+      <UniqueIdentifier>{2750be64-5be6-49a0-aca9-d088f863ba1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Light">
+      <UniqueIdentifier>{d5b20a3c-87c0-440c-9e08-7b7a05122a7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Rigidbody 2D">
+      <UniqueIdentifier>{54027048-95a9-45aa-9426-39f598402bb5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Text Renderer">
+      <UniqueIdentifier>{7bab25f5-908c-4699-a42d-568e5984a312}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Text Renderer\GlyphTexture">
+      <UniqueIdentifier>{582e1b31-c42b-45aa-95c8-5fd4153994c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Transform">
+      <UniqueIdentifier>{c163d6e5-275b-45c1-886e-b3ece796708e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Rigidbody">
+      <UniqueIdentifier>{4764e8b4-9032-4e68-bb49-c7b42c76fbd6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider">
+      <UniqueIdentifier>{559b30f8-c41d-4978-9dd2-45c4403d8fd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider\BoxCollider">
+      <UniqueIdentifier>{fd24ea65-9a0e-4708-81e5-6680c0d79f91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider\SphereCollider">
+      <UniqueIdentifier>{eb54909b-bdb3-45e3-a1b5-e2080da0a3d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider\CapsuleCollider">
+      <UniqueIdentifier>{2278dacf-34f6-453b-ac0c-2c48c43f0d20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Collider\TerrainCollider">
+      <UniqueIdentifier>{3b0873a8-dff9-48f7-b878-0671dfa2b128}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Obsolete">
+      <UniqueIdentifier>{b76b0743-c935-42c2-b562-5c05c54bf882}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Obsolete\D2D">
+      <UniqueIdentifier>{503e041c-57a0-4e17-8bde-be017cf58f85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Obsolete\Physics">
+      <UniqueIdentifier>{c9dd4768-43a1-44ce-9144-89c9f22e8ddf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Obsolete\Engine">
+      <UniqueIdentifier>{318f4948-a761-4c24-9add-6140b1b34583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene">
+      <UniqueIdentifier>{ad268c07-5bea-4670-91b0-29270ac60eb8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\Event Handler">
+      <UniqueIdentifier>{e439f826-38db-4638-9769-ebd4d2514976}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\Timer Function Manager">
+      <UniqueIdentifier>{be427f3a-e319-4d49-83ff-72921d954390}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader">
+      <UniqueIdentifier>{0e564312-5e8a-4335-adee-8f50fb16117a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Billboard">
+      <UniqueIdentifier>{df3eeb99-24af-4d07-b60d-dd1dadd970de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Gizmo">
+      <UniqueIdentifier>{19ec2d95-7845-4ca1-bf51-126f2534b867}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Shadow">
+      <UniqueIdentifier>{cb8ff5fd-be43-4868-b63f-09c6e2ceb720}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Skybox">
+      <UniqueIdentifier>{ad4be540-08c1-4fd2-aa2f-3b335f202016}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Object Rendering">
+      <UniqueIdentifier>{62e62799-8567-4368-bfc3-c63b76752fdb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Object Rendering\Deferred Rendering">
+      <UniqueIdentifier>{dcd21cb3-e58c-47e4-8ba5-ce38f94ef0fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Object Rendering\Forward Rendering">
+      <UniqueIdentifier>{cb95ce0b-07c3-4cc8-a21e-e0794479906b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Object Rendering\Common">
+      <UniqueIdentifier>{b49cdf53-14f0-44dd-a605-0a153ff06ddf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Obsolete">
+      <UniqueIdentifier>{077f4c45-aaa6-49fb-a71b-cdeab34b25d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Obsolete\PhongLighting">
+      <UniqueIdentifier>{e13d80b4-fbad-4d09-87c9-bd4635dade44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\UI Rendering">
+      <UniqueIdentifier>{b358b2b5-57a6-4772-bcc5-24d01253cb57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\UI Rendering\Forward Rendering">
+      <UniqueIdentifier>{9de11264-fa51-4315-9747-60a174d062c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility">
+      <UniqueIdentifier>{a8d141d8-06d6-4a99-b69f-bd2929d05791}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility\Math">
+      <UniqueIdentifier>{fee5bb87-802b-4a03-9a5c-4032168a03c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility\Random">
+      <UniqueIdentifier>{e29d3e35-af4e-48b3-be09-0a2b07c0dc9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility\File">
+      <UniqueIdentifier>{e61605e9-14a9-4881-ab47-60e678f305c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility\Gizmo">
+      <UniqueIdentifier>{78ba5476-d3d5-4115-8389-c10131954ae4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor">
+      <UniqueIdentifier>{f0a556a8-7047-424c-ab13-eeec36a56828}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\ObjectManager">
+      <UniqueIdentifier>{966398e6-56db-4a42-8ad7-bba137f1da97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Physics Manager\CollisionInfo">
+      <UniqueIdentifier>{2c88b593-3a1f-4ddd-9e8f-42961fc32301}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Physics Manager\PhysicsLayerManager">
+      <UniqueIdentifier>{c43aea1c-3e27-440b-873e-34821d368ae8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility\Physics">
+      <UniqueIdentifier>{c4a1fd95-2843-447f-9b5f-ab136f4c599d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Physics Manager\Raycast">
+      <UniqueIdentifier>{631309c4-680a-441c-bad9-ace282f67de5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Particle System">
+      <UniqueIdentifier>{00515a02-62d0-49b5-8663-08a16a08b460}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\Particle">
+      <UniqueIdentifier>{8a038062-9b3f-4ee4-884a-25a28581a9fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Rendering Structures\Particle">
+      <UniqueIdentifier>{649ad501-ced1-4815-9598-d3d49cf25a96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\PlayerController">
+      <UniqueIdentifier>{5bed6a02-b2d9-48c9-bfa1-0ec889062e08}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Renderer">
+      <UniqueIdentifier>{eef7db72-4492-415c-8f54-8dcd57b6bf32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\Component\Renderer\Mesh Renderer">
+      <UniqueIdentifier>{7ead925b-b02d-4b22-bb04-a8e794cc8ebe}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Component.h">
+      <Filter>Object\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="Window.h">
+      <Filter>Core\Window Manager\Window</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowManager.h">
+      <Filter>Core\Window Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugManager.h">
+      <Filter>Core\Debug Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="LogType.h">
+      <Filter>Core\Debug Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="ILogWriter.h">
+      <Filter>Core\Debug Manager\Writer</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleWriter.h">
+      <Filter>Core\Debug Manager\Writer</Filter>
+    </ClInclude>
+    <ClInclude Include="FileWriter.h">
+      <Filter>Core\Debug Manager\Writer</Filter>
+    </ClInclude>
+    <ClInclude Include="LogUnit.h">
+      <Filter>Core\Debug Manager\LogUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="DogeDefines.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Core.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineSettings.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineInitializationDescription.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Size.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="AssimpFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="DirectXFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="FMODFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGUIFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysXFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="WinAPIFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Random.h">
+      <Filter>Utility\Random</Filter>
+    </ClInclude>
+    <ClInclude Include="Math.h">
+      <Filter>Utility\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="ResourceManager.h">
+      <Filter>Core\Resource Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="InputManager.h">
+      <Filter>Core\Input Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="EffectManager.h">
+      <Filter>Obsolete\D2D</Filter>
+    </ClInclude>
+    <ClInclude Include="TimeManager.h">
+      <Filter>Core\Time Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="MatrixTransform.h">
+      <Filter>Obsolete\D2D</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsManager.h">
+      <Filter>Core\Physics Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="D2DRenderer.h">
+      <Filter>Obsolete\D2D</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneManager.h">
+      <Filter>Core\Scene Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="DrawingManager.h">
+      <Filter>Obsolete\D2D</Filter>
+    </ClInclude>
+    <ClInclude Include="FileManager.h">
+      <Filter>Utility\File</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageManager.h">
+      <Filter>Obsolete\D2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Core\Window Manager\Window Resource</Filter>
+    </ClInclude>
+    <ClInclude Include="Object.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Bone.h">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClInclude>
+    <ClInclude Include="Material.h">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClInclude>
+    <ClInclude Include="Mesh.h">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClInclude>
+    <ClInclude Include="Vertex.h">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClInclude>
+    <ClInclude Include="Billboard.h">
+      <Filter>Common\Rendering Structures\Billboard</Filter>
+    </ClInclude>
+    <ClInclude Include="BillboardMesh.h">
+      <Filter>Common\Rendering Structures\Billboard</Filter>
+    </ClInclude>
+    <ClInclude Include="BillboardVertex.h">
+      <Filter>Common\Rendering Structures\Billboard</Filter>
+    </ClInclude>
+    <ClInclude Include="GizmoVertex.h">
+      <Filter>Common\Rendering Structures\Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="GizmoMesh.h">
+      <Filter>Common\Rendering Structures\Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="VertexShader.h">
+      <Filter>Common\Rendering Structures\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="PixelShader.h">
+      <Filter>Common\Rendering Structures\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="SkyboxVertex.h">
+      <Filter>Common\Rendering Structures\Skybox</Filter>
+    </ClInclude>
+    <ClInclude Include="SkyboxMesh.h">
+      <Filter>Common\Rendering Structures\Skybox</Filter>
+    </ClInclude>
+    <ClInclude Include="Quaternion.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector2.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector3.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector4.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="Collision.h">
+      <Filter>Obsolete\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation2D.h">
+      <Filter>Obsolete\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation3D.h">
+      <Filter>Common\Engine Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="TimerFunctionManager.h">
+      <Filter>Scene\Timer Function Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="EventHandler.h">
+      <Filter>Scene\Event Handler</Filter>
+    </ClInclude>
+    <ClInclude Include="Animator.h">
+      <Filter>Obsolete\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Animator3D.h">
+      <Filter>Object\Component\Animator 3D</Filter>
+    </ClInclude>
+    <ClInclude Include="AudioManager.h">
+      <Filter>Object\Component\Audio Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="CircleCollider2D.h">
+      <Filter>Object\Component\Collider 2D\Circle Collider 2D</Filter>
+    </ClInclude>
+    <ClInclude Include="BoxCollider2D.h">
+      <Filter>Object\Component\Collider 2D\Box Collider 2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Collider2D.h">
+      <Filter>Object\Component\Collider 2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Object\Component\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Collider2DType.h">
+      <Filter>Object\Component\Collider 2D</Filter>
+    </ClInclude>
+    <ClInclude Include="SpriteRenderer.h">
+      <Filter>Obsolete\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="EventManager.h">
+      <Filter>Object\Component\Event Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="FiniteStateMachine.h">
+      <Filter>Object\Component\Finite State Machine</Filter>
+    </ClInclude>
+    <ClInclude Include="Light.h">
+      <Filter>Object\Component\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshRenderer.h">
+      <Filter>Object\Component\Renderer\Mesh Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="Rigidbody2D.h">
+      <Filter>Object\Component\Rigidbody 2D</Filter>
+    </ClInclude>
+    <ClInclude Include="TextRenderer.h">
+      <Filter>Object\Component\Text Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="Transform.h">
+      <Filter>Object\Component\Transform</Filter>
+    </ClInclude>
+    <ClInclude Include="Script.h">
+      <Filter>Object\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="FiniteState.h">
+      <Filter>Object\Component\Finite State Machine\State</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="DogeShaderDefines.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="CastingResult.h">
+      <Filter>Core\Physics Manager\in course of renovating</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionCheck.h">
+      <Filter>Core\Physics Manager\in course of renovating</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsConstant.h">
+      <Filter>Core\Physics Manager\in course of renovating</Filter>
+    </ClInclude>
+    <ClInclude Include="Rect.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="Color.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundManager.h">
+      <Filter>Core\Sound Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="NetworkManager.h">
+      <Filter>Core\Network Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="ResourceBank.h">
+      <Filter>Core\Resource Manager\Bank</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomFont.h">
+      <Filter>Common\Engine Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderingManager.h">
+      <Filter>Core\Rendering Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderResourceManager.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderingStateManager.h">
+      <Filter>Core\Rendering Manager\Rendering State Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="TransformDataContainer.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Constant Data\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="BoneDataContainer.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Constant Data\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="LightDataContainer.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Constant Data\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="MaterialDataContainer.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Constant Data\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderConstantData.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Constant Data</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderTexture2D.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderTexture2DArray.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="DataBindingInfo.h">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Constant Data</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderingManagerSettings.h">
+      <Filter>Core\Rendering Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="IMesh.h">
+      <Filter>Common\Rendering Structures\Standard\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="BoneTransform.h">
+      <Filter>Object\Component\Animator 3D</Filter>
+    </ClInclude>
+    <ClInclude Include="GlyphTexture.h">
+      <Filter>Object\Component\Text Renderer\GlyphTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo.h">
+      <Filter>Utility\Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="Rigidbody.h">
+      <Filter>Object\Component\Rigidbody</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsActor.h">
+      <Filter>Core\Physics Manager\PhysicsActor</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsMaterial.h">
+      <Filter>Common\Physics Structures\PhysicsMaterial</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsScene.h">
+      <Filter>Core\Physics Manager\PhysicsScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Collider.h">
+      <Filter>Object\Component\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="ColliderType.h">
+      <Filter>Object\Component\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="BoxCollider.h">
+      <Filter>Object\Component\Collider\BoxCollider</Filter>
+    </ClInclude>
+    <ClInclude Include="CapsuleCollider.h">
+      <Filter>Object\Component\Collider\CapsuleCollider</Filter>
+    </ClInclude>
+    <ClInclude Include="SphereCollider.h">
+      <Filter>Object\Component\Collider\SphereCollider</Filter>
+    </ClInclude>
+    <ClInclude Include="TerrainCollider.h">
+      <Filter>Object\Component\Collider\TerrainCollider</Filter>
+    </ClInclude>
+    <ClInclude Include="DogeEditor.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="SerializeFramework.h">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectManager.h">
+      <Filter>Scene\ObjectManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Matrix.h">
+      <Filter>Common\Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionDetectionMode.h">
+      <Filter>Core\Physics Manager\PhysicsActor</Filter>
+    </ClInclude>
+    <ClInclude Include="ForceMode.h">
+      <Filter>Core\Physics Manager\PhysicsActor</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionInfo.h">
+      <Filter>Core\Physics Manager\CollisionInfo</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsSceneEventCallback.h">
+      <Filter>Core\Physics Manager\PhysicsScene</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsLayerManager.h">
+      <Filter>Core\Physics Manager\PhysicsLayerManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics.h">
+      <Filter>Utility\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowStyle.h">
+      <Filter>Core\Window Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="RaycastResult.h">
+      <Filter>Core\Physics Manager\Raycast</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleSystem.h">
+      <Filter>Object\Component\Particle System</Filter>
+    </ClInclude>
+    <ClInclude Include="GeometryShader.h">
+      <Filter>Common\Rendering Structures\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="Particle.h">
+      <Filter>Common\Rendering Structures\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleVertex.h">
+      <Filter>Common\Rendering Structures\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerController.h">
+      <Filter>Object\Component\PlayerController</Filter>
+    </ClInclude>
+    <ClInclude Include="ComponentManager.h">
+      <Filter>Object\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="Renderer.h">
+      <Filter>Object\Component\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="ExceptObjectsQueryFilterCallback.h">
+      <Filter>Core\Physics Manager\Raycast</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="DogeEngine.ico">
+      <Filter>Core\Window Manager\Window Resource</Filter>
+    </Image>
+    <Image Include="small.ico">
+      <Filter>Core\Window Manager\Window Resource</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Component.cpp">
+      <Filter>Object\Component</Filter>
+    </ClCompile>
+    <ClCompile Include="Window.cpp">
+      <Filter>Core\Window Manager\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowManager.cpp">
+      <Filter>Core\Window Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugManager.cpp">
+      <Filter>Core\Debug Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="Core.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Random.cpp">
+      <Filter>Utility\Random</Filter>
+    </ClCompile>
+    <ClCompile Include="Math.cpp">
+      <Filter>Utility\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="ResourceManager.cpp">
+      <Filter>Core\Resource Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="InputManager.cpp">
+      <Filter>Core\Input Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectManager.cpp">
+      <Filter>Obsolete\D2D</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeManager.cpp">
+      <Filter>Core\Time Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="MatrixTransform.cpp">
+      <Filter>Obsolete\D2D</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsManager.cpp">
+      <Filter>Core\Physics Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="D2DRenderer.cpp">
+      <Filter>Obsolete\D2D</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneManager.cpp">
+      <Filter>Core\Scene Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawingManager.cpp">
+      <Filter>Obsolete\D2D</Filter>
+    </ClCompile>
+    <ClCompile Include="FileManager.cpp">
+      <Filter>Utility\File</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageManager.cpp">
+      <Filter>Obsolete\D2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Object.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Bone.cpp">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClCompile>
+    <ClCompile Include="Material.cpp">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>Common\Rendering Structures\Standard</Filter>
+    </ClCompile>
+    <ClCompile Include="BillboardMesh.cpp">
+      <Filter>Common\Rendering Structures\Billboard</Filter>
+    </ClCompile>
+    <ClCompile Include="GizmoMesh.cpp">
+      <Filter>Common\Rendering Structures\Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="PixelShader.cpp">
+      <Filter>Common\Rendering Structures\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="VertexShader.cpp">
+      <Filter>Common\Rendering Structures\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="SkyboxMesh.cpp">
+      <Filter>Common\Rendering Structures\Skybox</Filter>
+    </ClCompile>
+    <ClCompile Include="Quaternion.cpp">
+      <Filter>Common\Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector2.cpp">
+      <Filter>Common\Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector3.cpp">
+      <Filter>Common\Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector4.cpp">
+      <Filter>Common\Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="Collision.cpp">
+      <Filter>Obsolete\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation2D.cpp">
+      <Filter>Obsolete\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation3D.cpp">
+      <Filter>Common\Engine Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="TimerFunctionManager.cpp">
+      <Filter>Scene\Timer Function Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="EventHandler.cpp">
+      <Filter>Scene\Event Handler</Filter>
+    </ClCompile>
+    <ClCompile Include="Animator.cpp">
+      <Filter>Obsolete\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Animator3D.cpp">
+      <Filter>Object\Component\Animator 3D</Filter>
+    </ClCompile>
+    <ClCompile Include="AudioManager.cpp">
+      <Filter>Object\Component\Audio Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="CircleCollider2D.cpp">
+      <Filter>Object\Component\Collider 2D\Circle Collider 2D</Filter>
+    </ClCompile>
+    <ClCompile Include="BoxCollider2D.cpp">
+      <Filter>Object\Component\Collider 2D\Box Collider 2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Collider2D.cpp">
+      <Filter>Object\Component\Collider 2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>Object\Component\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="SpriteRenderer.cpp">
+      <Filter>Obsolete\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="EventManager.cpp">
+      <Filter>Object\Component\Event Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="FiniteStateMachine.cpp">
+      <Filter>Object\Component\Finite State Machine</Filter>
+    </ClCompile>
+    <ClCompile Include="Light.cpp">
+      <Filter>Object\Component\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="MeshRenderer.cpp">
+      <Filter>Object\Component\Renderer\Mesh Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="Rigidbody2D.cpp">
+      <Filter>Object\Component\Rigidbody 2D</Filter>
+    </ClCompile>
+    <ClCompile Include="TextRenderer.cpp">
+      <Filter>Object\Component\Text Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="Transform.cpp">
+      <Filter>Object\Component\Transform</Filter>
+    </ClCompile>
+    <ClCompile Include="Script.cpp">
+      <Filter>Object\Component</Filter>
+    </ClCompile>
+    <ClCompile Include="FiniteState.cpp">
+      <Filter>Object\Component\Finite State Machine\State</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="CastingResult.cpp">
+      <Filter>Core\Physics Manager\in course of renovating</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionCheck.cpp">
+      <Filter>Core\Physics Manager\in course of renovating</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsConstant.cpp">
+      <Filter>Core\Physics Manager\in course of renovating</Filter>
+    </ClCompile>
+    <ClCompile Include="Color.cpp">
+      <Filter>Common\Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundManager.cpp">
+      <Filter>Core\Sound Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="NetworkManager.cpp">
+      <Filter>Core\Network Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomFont.cpp">
+      <Filter>Common\Engine Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderingManager.cpp">
+      <Filter>Core\Rendering Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderResourceManager.cpp">
+      <Filter>Core\Rendering Manager\Shader Resource Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderingStateManager.cpp">
+      <Filter>Core\Rendering Manager\Rendering State Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderTexture2D.cpp">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderTexture2DArray.cpp">
+      <Filter>Core\Rendering Manager\Shader Resource Manager\Shader Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="GlyphTexture.cpp">
+      <Filter>Object\Component\Text Renderer\GlyphTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo.cpp">
+      <Filter>Utility\Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="Rigidbody.cpp">
+      <Filter>Object\Component\Rigidbody</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsActor.cpp">
+      <Filter>Core\Physics Manager\PhysicsActor</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsMaterial.cpp">
+      <Filter>Common\Physics Structures\PhysicsMaterial</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsScene.cpp">
+      <Filter>Core\Physics Manager\PhysicsScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Collider.cpp">
+      <Filter>Object\Component\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="BoxCollider.cpp">
+      <Filter>Object\Component\Collider\BoxCollider</Filter>
+    </ClCompile>
+    <ClCompile Include="CapsuleCollider.cpp">
+      <Filter>Object\Component\Collider\CapsuleCollider</Filter>
+    </ClCompile>
+    <ClCompile Include="SphereCollider.cpp">
+      <Filter>Object\Component\Collider\SphereCollider</Filter>
+    </ClCompile>
+    <ClCompile Include="TerrainCollider.cpp">
+      <Filter>Object\Component\Collider\TerrainCollider</Filter>
+    </ClCompile>
+    <ClCompile Include="DogeEditor.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectManager.cpp">
+      <Filter>Scene\ObjectManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Matrix.cpp">
+      <Filter>Common\Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionInfo.cpp">
+      <Filter>Core\Physics Manager\CollisionInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsSceneEventCallback.cpp">
+      <Filter>Core\Physics Manager\PhysicsScene</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsLayerManager.cpp">
+      <Filter>Core\Physics Manager\PhysicsLayerManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics.cpp">
+      <Filter>Utility\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleSystem.cpp">
+      <Filter>Object\Component\Particle System</Filter>
+    </ClCompile>
+    <ClCompile Include="GeometryShader.cpp">
+      <Filter>Common\Rendering Structures\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="Particle.cpp">
+      <Filter>Common\Rendering Structures\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayerController.cpp">
+      <Filter>Object\Component\PlayerController</Filter>
+    </ClCompile>
+    <ClCompile Include="ComponentManager.cpp">
+      <Filter>Object\Component</Filter>
+    </ClCompile>
+    <ClCompile Include="Renderer.cpp">
+      <Filter>Object\Component\Renderer</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SampleTexture.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="MaterialData.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="TransformData_Vertex.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="BoneData.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="LightData_Pixel.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="Textures.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="Samplers.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="ShaderDefines.fxh">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="PhongLightingFunctions.fxh">
+      <Filter>Shader\Obsolete\PhongLighting</Filter>
+    </None>
+    <None Include="PBRFunctions.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="TransformData_Pixel.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+    <None Include="LightData_Vertex.fxh">
+      <Filter>Shader\Object Rendering\Common</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="SkyboxPixelShader.hlsl">
+      <Filter>Shader\Skybox</Filter>
+    </FxCompile>
+    <FxCompile Include="SkyboxVertexShader.hlsl">
+      <Filter>Shader\Skybox</Filter>
+    </FxCompile>
+    <FxCompile Include="ShadowVertexShadow.hlsl">
+      <Filter>Shader\Shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="GizmoPixelShader.hlsl">
+      <Filter>Shader\Gizmo</Filter>
+    </FxCompile>
+    <FxCompile Include="GizmoVertexShader.hlsl">
+      <Filter>Shader\Gizmo</Filter>
+    </FxCompile>
+    <FxCompile Include="BillboardPixelShader.hlsl">
+      <Filter>Shader\Billboard</Filter>
+    </FxCompile>
+    <FxCompile Include="BillboardVertexShader.hlsl">
+      <Filter>Shader\Billboard</Filter>
+    </FxCompile>
+    <FxCompile Include="ForwardPBRVertexShader.hlsl">
+      <Filter>Shader\Object Rendering\Forward Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="ForwardPBRPixelShader.hlsl">
+      <Filter>Shader\Object Rendering\Forward Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="DeferredPBRPixelShader.hlsl">
+      <Filter>Shader\Object Rendering\Deferred Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="DeferredPBRVertexShader.hlsl">
+      <Filter>Shader\Object Rendering\Deferred Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="DeferredFinalRenderingPixelShader.hlsl">
+      <Filter>Shader\Object Rendering\Deferred Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="DeferredFinalRenderingVertexShader.hlsl">
+      <Filter>Shader\Object Rendering\Deferred Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="UIRenderingPixelShader.hlsl">
+      <Filter>Shader\UI Rendering\Forward Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="UIRenderingVertexShader.hlsl">
+      <Filter>Shader\UI Rendering\Forward Rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="ParticleVertexShader.hlsl">
+      <Filter>Shader\Particle</Filter>
+    </FxCompile>
+    <FxCompile Include="ParticlePixelShader.hlsl">
+      <Filter>Shader\Particle</Filter>
+    </FxCompile>
+    <FxCompile Include="ParticleGeometryShader.hlsl">
+      <Filter>Shader\Particle</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DogeEngine.rc">
+      <Filter>Core\Window Manager\Window Resource</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="workbench.txt" />
+  </ItemGroup>
+</Project>

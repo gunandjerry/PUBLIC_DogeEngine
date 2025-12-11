@@ -1,0 +1,4 @@
+To do
+- TimerFunctionManager -> Coroutine
+- Component Manager
+- Divide space in rendering

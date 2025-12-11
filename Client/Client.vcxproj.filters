@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="SampleObject.cpp">
+      <Filter>Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="SampleGameManager.cpp">
+      <Filter>Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="SamplePhysXMaster.cpp">
+      <Filter>Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="SamplePBRLigthingMaster.cpp">
+      <Filter>Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="SampleScene.cpp">
+      <Filter>Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="ShopSimulatorScene.cpp">
+      <Filter>ShopSimulator\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="ShopKeeper.cpp">
+      <Filter>ShopSimulator\Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Customer.cpp">
+      <Filter>ShopSimulator\Object</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Sample">
+      <UniqueIdentifier>{822bb608-fb87-460f-88b0-c223fc354c5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ShopSimulator">
+      <UniqueIdentifier>{0d86dd26-9d94-4c4b-bcac-252086169a97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ShopSimulator\Scene">
+      <UniqueIdentifier>{ef911cd6-d495-4fc9-a520-59f18914824c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ShopSimulator\Object">
+      <UniqueIdentifier>{8eb872fc-2faf-4091-9d9a-524469017ab4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Client.h" />
+    <ClInclude Include="DogeEngine.h" />
+    <ClInclude Include="SampleObject.h">
+      <Filter>Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="SampleGameManager.h">
+      <Filter>Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="SamplePhysXMaster.h">
+      <Filter>Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="SamplePBRLigthingMaster.h">
+      <Filter>Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="SampleCameraController.h">
+      <Filter>Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="SampleBillboard.h">
+      <Filter>Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="SampleScene.h">
+      <Filter>Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="ShopSimulatorScene.h">
+      <Filter>ShopSimulator\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="ShopKeeper.h">
+      <Filter>ShopSimulator\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Customer.h">
+      <Filter>ShopSimulator\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="SmokeBillboard.h">
+      <Filter>ShopSimulator\Object</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
